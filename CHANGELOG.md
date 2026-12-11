@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project
 adheres to [Semantic Import Versioning](https://go.dev/ref/mod#major-version-suffixes).
 
+## [2.1.6] - 2026-12-12
+
+### Changed
+
+- Require Go 1.27.5.
+- Update the CI tooling used for code quality and dependency vulnerability checks.
+
 ## [2.1.5] - 2026-11-13
 
 ### Changed
