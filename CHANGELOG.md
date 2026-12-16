@@ -4,6 +4,23 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project
 adheres to [Semantic Import Versioning](https://go.dev/ref/mod#major-version-suffixes).
 
+## [2.1.8] - 2026-12-16
+
+### Changed
+
+- Update `golang.org/x/crypto` from v0.61.0 to v0.62.0.
+
+The module path and public API are unchanged.
+
+## [2.1.7] - 2026-12-16
+
+### Changed
+
+- Update `golang.org/x/crypto` from v0.59.0 to v0.61.0.
+- Update `golang.org/x/sys` from v0.50.0 to v0.51.0.
+
+The module path and public API are unchanged.
+
 ## [2.1.6] - 2026-12-12
 
 ### Changed
