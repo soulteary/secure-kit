@@ -4,6 +4,14 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project
 adheres to [Semantic Import Versioning](https://go.dev/ref/mod#major-version-suffixes).
 
+## [2.1.9] - 2026-12-30
+
+### Changed
+
+- Update CI to Go Test Report v1.1.4, Go Report Card v1.1.8,
+  golangci-lint v2.16.0 and govulncheck v1.11.0.
+- Keep the Go 1.27.5 requirement and the module dependencies unchanged.
+
 ## [2.1.8] - 2026-12-16
 
 ### Changed
@@ -327,3 +335,4 @@ sensitive-data masking.
 [1.1.1]: https://github.com/soulteary/secure-kit/releases/tag/v1.1.1
 [1.1.0]: https://github.com/soulteary/secure-kit/releases/tag/v1.1.0
 [1.0.0]: https://github.com/soulteary/secure-kit/releases/tag/v1.0.0
+[2.1.9]: https://github.com/soulteary/secure-kit/releases/tag/v2.1.9
